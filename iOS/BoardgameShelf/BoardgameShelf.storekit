@@ -1,0 +1,44 @@
+{
+  "identifier" : "BoardgameShelf",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "boardgameshelf_pro_group",
+      "localizations" : [],
+      "name" : "BoardgameShelf Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "1.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "boardgameshelf_pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlock Missing-piece checklist and play-history log",
+              "displayName" : "BoardgameShelf Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.shimondeitel.boardgameshelf.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "BoardgameShelf Pro Monthly",
+          "subscriptionGroupID" : "boardgameshelf_pro_group",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
