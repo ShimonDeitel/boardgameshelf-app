@@ -35,7 +35,6 @@ targets:
     platform: iOS
     sources:
       - path: BoardgameShelfTests
-      - path: BoardgameShelf.storekit
     dependencies:
       - target: BoardgameShelf
     settings:
